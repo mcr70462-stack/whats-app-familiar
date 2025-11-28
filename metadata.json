@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Connect",
+  "description": "A minimalist, WhatsApp-style messaging app for private groups featuring real-time AI audio/video calls powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
